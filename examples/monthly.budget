@@ -1,0 +1,12 @@
+# Monthly budget example
+income salary 5000k
+income freelance 750k
+expense rent 1500k housing
+expense food 1200k living
+expense transport 400k living
+expense internet 300k bills
+goal emergency_fund 10000k
+goal laptop 8000k
+print summary
+print expenses
+print goals
